@@ -1,1 +1,43 @@
-Welcome to the archivist wiki!
+# archivist
+
+**Point it at a directory of `.deb` files and get a signed apt repository.
+Publish that repository to any S3-compatible bucket, on your own domain.**
+
+> [!WARNING]
+> **Pre-release.** These pages describe the design target. Commands marked
+> *planned* do not work yet. See [Roadmap](Roadmap) for what is actually
+> built.
+
+## Start here
+
+| Page | What it covers |
+|---|---|
+| [Getting Started](Getting-Started) | Install, build a first repository, point `apt` at it |
+| [Configuration](Configuration) | Every field of `archivist.yml` |
+| [Signing Keys](Signing-Keys) | Key generation, CI handling, rotation |
+| [Repository Layout](Repository-Layout) | What gets published, and where |
+| [Verification](Verification) | Proving a published repository is intact |
+| [Decisions](decisions-README) | Why the design is the way it is |
+| [Roadmap](Roadmap) | Milestones and scope boundaries |
+| [Extraction Inventory](Extraction-Inventory) | What this was extracted from, and what was left behind |
+
+## The problem
+
+Publishing Debian packages properly means learning `reprepro`, GPG key handling
+in CI, repository metadata layout, and multi-architecture packaging. Most small
+projects skip it and drop loose `.deb` files on a releases page, so their users
+download binaries over HTTPS and hope. The hosted services that solve this
+charge for it and hold your repository on their domain.
+
+`archivist` is a single static binary. It runs in your CI, signs with your key,
+and publishes to storage you control.
+
+## What it will not do
+
+Build packages. Host anything. Provide a web UI. Promote packages between
+channels. See [scope discipline](Roadmap#scope-discipline) — the list is
+deliberate, and it is the main thing keeping this project finishable.
+
+---
+
+<sub>This wiki is generated from <a href="https://github.com/Guys-Inc-Public/archivist/tree/main/docs"><code>docs/</code></a> and is rebuilt on every merge to <code>main</code>. Edits made here are overwritten — open a pull request against <code>docs/</code> instead.</sub>
