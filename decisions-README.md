@@ -29,3 +29,4 @@ rather than edited, so the history of the design stays legible.
 | [0011](decisions-0011-valid-until-is-opt-in) | `Valid-Until` is opt-in and unset by default | Accepted |
 | [0012](decisions-0012-metadata-sidecar-format) | The metadata sidecar format | Accepted |
 | [0013](decisions-0013-deb-decompression-support) | Decompress control archives in-process: gzip, xz and zstd | Accepted |
+| [0014](decisions-0014-no-generated-landing-page) | `archivist` does not generate `index.html` | Accepted |
