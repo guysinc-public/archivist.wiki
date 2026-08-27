@@ -24,3 +24,7 @@ rather than edited, so the history of the design stays legible.
 | [0006](decisions-0006-identity-from-control-stanzas) | Package identity comes from control stanzas, never filenames | Accepted |
 | [0007](decisions-0007-docs-in-repo-mirrored-to-wiki) | `docs/` is the source of truth; the wiki is generated | Accepted |
 | [0008](decisions-0008-tool-owns-install-snippet) | `archivist` generates the install snippet | Accepted |
+| [0009](decisions-0009-openpgp-library-not-gpg) | Sign with a Go OpenPGP library, not by invoking `gpg` | Accepted |
+| [0010](decisions-0010-object-storage-sdk) | Use `aws-sdk-go-v2` for object storage | Accepted |
+| [0011](decisions-0011-valid-until-is-opt-in) | `Valid-Until` is opt-in and unset by default | Accepted |
+| [0012](decisions-0012-metadata-sidecar-format) | The metadata sidecar format | Accepted |
