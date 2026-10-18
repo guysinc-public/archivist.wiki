@@ -40,4 +40,4 @@ deliberate, and it is the main thing keeping this project finishable.
 
 ---
 
-<sub>This wiki is generated from <a href="https://github.com/Guys-Inc-Public/archivist/tree/main/docs"><code>docs/</code></a> and is rebuilt on every merge to <code>main</code>. Edits made here are overwritten — open a pull request against <code>docs/</code> instead.</sub>
+<sub>This wiki is generated from <a href="https://github.com/guysinc-public/archivist/tree/main/docs"><code>docs/</code></a> and is rebuilt on every merge to <code>main</code>. Edits made here are overwritten — open a pull request against <code>docs/</code> instead.</sub>
